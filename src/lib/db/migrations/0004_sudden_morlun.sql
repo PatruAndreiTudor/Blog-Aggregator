@@ -1,0 +1,1 @@
+ALTER TABLE "feeds" ALTER COLUMN "lastFetchedAt" SET DATA TYPE timestamp;
